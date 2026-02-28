@@ -1,5 +1,17 @@
+import sys
+
+from PyQt6.QtWidgets import QApplication
+
+from app.ui.main_window import MainWindow
+
+
 def main():
-    print('Hello from media-clip!')
+    app = QApplication(sys.argv)
+    app.setApplicationName('MediaClip')
+    app.setOrganizationName('MediaClip')
+    window = MainWindow()
+    window.show()
+    sys.exit(app.exec())
 
 
 if __name__ == '__main__':
